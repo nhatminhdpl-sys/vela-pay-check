@@ -1,0 +1,40 @@
+{
+  "name": "vela-pay-check",
+  "version": "0.1.0",
+  "description": "Zero-dependency offline CLI to validate IBAN Mod-97 checksums, EMVCo QR CRC-16 payloads, and Webhook HMAC-SHA256 signatures.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "vela-pay-check": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "fintech",
+    "iban",
+    "iso-13616",
+    "emvco",
+    "qr",
+    "crc16",
+    "webhook",
+    "hmac",
+    "standard-webhooks",
+    "zero-dependency",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nhatminhdpl-sys/vela-pay-check.git"
+  },
+  "homepage": "https://github.com/nhatminhdpl-sys/vela-pay-check#readme"
+}
